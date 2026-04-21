@@ -1,0 +1,97 @@
+:root {
+  --bg-dark: #0f172a;
+  --surface-dark: #111827;
+  --accent: #f59e0b;
+  --text-light: #f8fafc;
+  --text-muted: #cbd5e1;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fb;
+  color: #0f172a;
+}
+
+.site-navbar {
+  background: linear-gradient(90deg, var(--bg-dark), var(--surface-dark));
+  box-shadow: 0 8px 20px rgba(2, 6, 23, 0.25);
+}
+
+.navbar .nav-link {
+  border-radius: 8px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  background-color: rgba(245, 158, 11, 0.2);
+  color: #fff;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #111827, #1e293b);
+  color: var(--text-light);
+}
+
+.hero-section .lead {
+  color: var(--text-muted);
+}
+
+.section-title {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.section-badge {
+  color: #0f172a;
+  border: 1px solid #e2e8f0;
+}
+
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 30px rgba(15, 23, 42, 0.2) !important;
+}
+
+.btn-warning {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #111827;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.btn-warning:hover {
+  background-color: #d97706;
+  border-color: #d97706;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.contact-card {
+  background-color: #ffffff;
+}
+
+.form-control,
+.form-select {
+  border-radius: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 0.2rem rgba(245, 158, 11, 0.25);
+}
+
+.footer-dark {
+  background-color: #0f172a;
+  color: #cbd5e1;
+}
